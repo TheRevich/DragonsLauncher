@@ -34,3 +34,6 @@ INSTANCIAS: boton ⇪ en cada tarjeta (Compartir) y IMPORTAR arriba. Formas: COD
 
 Amigos (chat), temas completos y Plus v2
 AMIGOS (barra superior): cada uno tiene un buzon secreto y un par de claves X25519; el codigo de amigo (DLAMIGO1:...) se intercambia una vez y desde ahi los mensajes van cifrados de extremo a extremo (AES-GCM) por ntfy.sh (gratis, sin cuentas; guarda ~12 h para quien esta desconectado). Solicitudes con aceptar/rechazar/bloquear. Para usar tu propio servidor ntfy cambia NtfyCanal. TEMA COMPLETO (Plus): el CSS usa variables -dl-cN (styles.css, bloque .root) y TemaCss las recalcula desde el color elegido: botones, bordes, letras y brillos. PLUS: cada clave se puede activar en 2 equipos (Plus.MAX_EQUIPOS); activar/cambiar se aplica al instante. Ventajas: sin patrocinadores, tema completo, neon arcoiris, 4 fondos, copia automatica de mundos, poses exclusivas, estrella con amigos. ACTUALIZAR a tus amigos.
+
+v1.2.0: perfiles, en linea, sonido, amigos por nombre
+AMIGOS: perfil con avatar 3D y pose (como Roblox), estado En linea / Jugando / Desconectado, sonido al llegar un mensaje (AJUSTES lo apaga), agregar por NOMBRE (solo cuentas premium; las sin conexion solo por codigo) con codigo de seguridad para verificar. Skins: el modelo ya se ve desde arriba (antes se veia la cara inferior de la cabeza).
