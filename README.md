@@ -37,3 +37,7 @@ AMIGOS (barra superior): cada uno tiene un buzon secreto y un par de claves X255
 
 v1.2.0: perfiles, en linea, sonido, amigos por nombre
 AMIGOS: perfil con avatar 3D y pose (como Roblox), estado En linea / Jugando / Desconectado, sonido al llegar un mensaje (AJUSTES lo apaga), agregar por NOMBRE (solo cuentas premium; las sin conexion solo por codigo) con codigo de seguridad para verificar. Skins: el modelo ya se ve desde arriba (antes se veia la cara inferior de la cabeza).
+
+AJUSTES > DONDE SE GUARDAN TUS DATOS: elige otra carpeta/disco para instancias y servidores (mueve lo que ya tienes, valida el destino, pide reiniciar).
+PLUS: optimizacion de Java (flags tipo Aikar) en juego y servidores, copia automatica del mundo del servidor antes de encenderlo, y 4 sonidos de mensaje a elegir.
+SE ESTA TRABAJANDO EN UNA ACTUALIZACION IMPORTANTE PARA PROTEGERLOS A USTEDES DEL Virus "Minecraft2Shell" IMPLEMENTANDO UN PARCHE EN LA V1.2.4
