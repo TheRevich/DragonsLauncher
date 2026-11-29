@@ -41,3 +41,17 @@ AMIGOS: perfil con avatar 3D y pose (como Roblox), estado En linea / Jugando / D
 AJUSTES > DONDE SE GUARDAN TUS DATOS: elige otra carpeta/disco para instancias y servidores (mueve lo que ya tienes, valida el destino, pide reiniciar).
 PLUS: optimizacion de Java (flags tipo Aikar) en juego y servidores, copia automatica del mundo del servidor antes de encenderlo, y 4 sonidos de mensaje a elegir.
 SE ESTA TRABAJANDO EN UNA ACTUALIZACION IMPORTANTE PARA PROTEGERLOS A USTEDES DEL Virus "Minecraft2Shell" IMPLEMENTANDO UN PARCHE EN LA V1.2.4
+
+v1.2.4: proteccion Minecraft2Shell
+Minecraft2Shell (nov 2026): fuente TrueType manipulada en un resource pack -> ejecucion de codigo via FreeType (Java desde 1.20.5).
+El launcher: (1) baja solo el JSON actualizado de cada version cuando Mojang lo cambia (compara sha1 con el manifiesto), asi llega la biblioteca lwjgl-freetype parcheada;
+(2) antes de jugar detecta si la version aun trae FreeType sin parche y avisa; (3) devuelve a "preguntar" los servidores de servers.dat que aceptaban resource packs sin preguntar (guarda servers.dat.dragons-copia);
+(4) avisa de packs con fuentes .ttf/.otf; (5) AJUSTES > SEGURIDAD: revisar instancias y opcion de usar un agente Java de la comunidad (no oficial).
+Es mitigacion: la correccion real es de Mojang (FreeType 2.15.0).
+
+v1.2.5: insignia del dragon
+El dragon (src/main/resources/.../insignia.png) aparece al inicio de los nombres en AMIGOS (lista, solicitudes, chat y perfil), teñido con el color del tema.
+
+v1.3.0: insignia del dragon en el juego (Forge 1.20.1)
+El launcher pone la insignia del dragon en tu nombre ahora esta de prueba en una version espedifica 1.20.1 forge asta corregirlo bien y agregar a todas las versiones o solo empesaremos desde la 1.20.1 para arriba para cada loader fabric forge y neoforge
+el mod lee esa lista y pone el dragon al inicio del nombre. AJUSTES > INSIGNIA DEL DRAGON lo apaga. Cada version de Minecraft/loader necesita su propia compilacion del mod.
