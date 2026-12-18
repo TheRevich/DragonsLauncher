@@ -55,3 +55,7 @@ El dragon (src/main/resources/.../insignia.png) aparece al inicio de los nombres
 v1.3.0: insignia del dragon en el juego (Forge 1.20.1)
 El launcher pone la insignia del dragon en tu nombre ahora esta de prueba en una version espedifica 1.20.1 forge asta corregirlo bien y agregar a todas las versiones o solo empesaremos desde la 1.20.1 para arriba para cada loader fabric forge y neoforge
 el mod lee esa lista y pone el dragon al inicio del nombre. AJUSTES > INSIGNIA DEL DRAGON lo apaga. Cada version de Minecraft/loader necesita su propia compilacion del mod.
+
+v1.3.2: noticias con la votacion de Dragons Nexus
+NOTICIAS (panel derecho y pestana): siempre salen 3 tarjetas (VOTAR en VoxelRank con la cuenta atras de reinicio de votos, IP del servidor con boton COPIAR, Discord).
+<img width="1571" height="1055" alt="image" src="https://github.com/user-attachments/assets/9837d5be-f95a-4aa4-a802-4a01a6e8d5f2" />
