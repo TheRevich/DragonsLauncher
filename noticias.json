@@ -2,10 +2,24 @@
   "noticias": [
     {
       "titulo": "NUEVO EVENTO",
-      "texto": "Cambia este texto en tu repositorio de GitHub (archivo noticias.json) y aparece en el launcher sin sacar versión nueva.",
+      "texto": "¡Ya están activos los nuevos eventos en Dragons Nexus! Entra a nuestro Discord para ver todos los detalles, participar y no perderte ninguna sorpresa.",
       "fecha": "Hoy",
       "enlace": "https://discord.gg/rtfCe87z7J",
       "boton": "VER EN DISCORD"
+    },
+    {
+      "titulo": "🎄 ESFERAS NAVIDEÑAS DE CRISTAL",
+      "texto": "¡Del 18 al 31 de diciembre! Construye tu propia esfera navideña de cristal (individual, sin litemáticas) y recrea una escena mágica. Se evalúa creatividad (30), decoración (25), originalidad (20), detalles interiores (15) y presentación (10). ¡Regístrate antes de participar!",
+      "fecha": "18 - 31 Dic",
+      "enlace": "https://docs.google.com/forms/d/e/1FAIpQLSddwGKt1QsfjxDult_GY27TqqJciuSJPHAZftGU8uOO3XfLaA/viewform?usp=dialog",
+      "boton": "REGISTRARSE"
+    },
+    {
+      "titulo": "💸 EVENTO DE INVITACIONES ($3 USD)",
+      "texto": "¡Durante todo este mes, por cada amigo real y activo que invites al servidor y se una a nuestro Discord, acumulas $3 USD en tu tarjeta de descuento para la tienda! IP: play.dragonsnexus.com (Bedrock: 25627).",
+      "fecha": "Todo el mes",
+      "enlace": "https://store.dragonsnexus.com",
+      "boton": "IR A LA TIENDA"
     }
   ]
 }
