@@ -1,0 +1,11 @@
+{
+  "noticias": [
+    {
+      "titulo": "NUEVO EVENTO",
+      "texto": "Cambia este texto en tu repositorio de GitHub (archivo noticias.json) y aparece en el launcher sin sacar versión nueva.",
+      "fecha": "Hoy",
+      "enlace": "https://discord.gg/rtfCe87z7J",
+      "boton": "VER EN DISCORD"
+    }
+  ]
+}
