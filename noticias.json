@@ -1,6 +1,13 @@
 {
   "noticias": [
     {
+      "titulo": "NUEVA PÁGINA WEB OFICIAL",
+      "texto": "¡Ya está en línea la nueva web de GreenDragonMC Studios! Explora nuestros proyectos, animaciones 2D/3D, servicios de desarrollo y conecta con el servidor Dragons Nexus. Crea tu cuenta o inicia sesión con Discord.",
+      "fecha": "Hoy",
+      "enlace": "https://greendragonmcstudio.revichjesus.workers.dev",
+      "boton": "VISITAR WEB"
+    },
+    {
       "titulo": "NUEVO EVENTO",
       "texto": "¡Ya están activos los nuevos eventos en Dragons Nexus! Entra a nuestro Discord para ver todos los detalles, participar y no perderte ninguna sorpresa.",
       "fecha": "Hoy",
